@@ -1,0 +1,38 @@
+2026-03-04 19:26:14,154 - VoxForge - INFO - Starting VoxForge Pro...
+2026-03-04 19:26:16,578 - VoxForge - ERROR - Fatal error: 'QToolBar' object has no attribute 'addStretch'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\voice cloning and voice generation\main.py", line 58, in main
+    app, window = setup_application()
+                  ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\User\Desktop\voice cloning and voice generation\main.py", line 48, in setup_application
+    window = MainWindow()
+  File "C:\Users\User\Desktop\voice cloning and voice generation\voxforge\ui\main_window.py", line 102, in __init__
+    self._create_toolbars()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\User\Desktop\voice cloning and voice generation\voxforge\ui\main_window.py", line 445, in _create_toolbars
+    main_toolbar.addStretch()
+    ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'QToolBar' object has no attribute 'addStretch'
+2026-03-04 19:26:40,361 - VoxForge - INFO - Starting VoxForge Pro...
+2026-03-04 19:26:42,141 - VoxForge - INFO - Application initialized successfully
+2026-03-04 19:56:27,234 - VoxForge - INFO - Starting VoxForge Pro...
+2026-03-04 19:56:28,595 - VoxForge - INFO - Application initialized successfully
+2026-03-04 21:14:27,350 - VoxForge - INFO - Starting VoxForge Pro...
+2026-03-04 21:14:28,344 - VoxForge - ERROR - Fatal error: cannot import name 'QShortcut' from 'PyQt6.QtWidgets' (C:\Users\User\AppData\Roaming\Python\Python314\site-packages\PyQt6\QtWidgets.pyd)
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\voice cloning and voice generation\main.py", line 60, in main
+    app, window = setup_application()
+                  ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\User\Desktop\voice cloning and voice generation\main.py", line 43, in setup_application
+    from voxforge.ui.main_window import MainWindow
+  File "C:\Users\User\Desktop\voice cloning and voice generation\voxforge\ui\__init__.py", line 5, in <module>
+    from .main_window import MainWindow
+  File "C:\Users\User\Desktop\voice cloning and voice generation\voxforge\ui\main_window.py", line 5, in <module>
+    from PyQt6.QtWidgets import (
+    ...<5 lines>...
+    )
+ImportError: cannot import name 'QShortcut' from 'PyQt6.QtWidgets' (C:\Users\User\AppData\Roaming\Python\Python314\site-packages\PyQt6\QtWidgets.pyd)
+2026-03-04 21:14:59,721 - VoxForge - INFO - Starting VoxForge Pro...
+2026-03-04 21:15:01,052 - VoxForge - INFO - Application initialized successfully
+2026-03-10 20:40:51,730 - VoxForge - INFO - Starting VoxForge Pro...
+2026-03-10 21:02:03,207 - VoxForge - INFO - Starting VoxForge Pro...
